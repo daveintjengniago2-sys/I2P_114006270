@@ -1,0 +1,601 @@
+{
+  "map": [
+    {
+      "path": "map.tmx",
+      "teleport": [
+        {
+          "x": 24,
+          "y": 23,
+          "destination": "gym.tmx",
+          "target_x": 12,
+          "target_y": 13
+        },
+        {
+          "x": 48,
+          "y": 37,
+          "destination": "map2.tmx",
+          "target_x": 24,
+          "target_y": 2
+        },
+        {
+          "x": 49,
+          "y": 37,
+          "destination": "map2.tmx",
+          "target_x": 24,
+          "target_y": 2
+        }
+      ],
+      "player": {
+        "x": 48.0,
+        "y": 31.0
+      },
+      "enemy_trainers": [
+        {
+          "x": 24.0,
+          "y": 29.0,
+          "sprite_name": "ow2",
+          "classification": "stationary",
+          "facing": "DOWN",
+          "max_tiles": 2
+        },
+        {
+          "x": 54.0,
+          "y": 16.0,
+          "sprite_name": "ow3",
+          "classification": "stationary",
+          "facing": "UP",
+          "max_tiles": 2
+        },
+        {
+          "x": 31.0,
+          "y": 31.0,
+          "sprite_name": "ow4",
+          "classification": "stationary",
+          "facing": "UP",
+          "max_tiles": 2
+        }
+      ],
+      "sellers": [],
+      "shop_keepers": [
+        {
+          "x": 20.0,
+          "y": 30.0,
+          "sprite_name": "ow5",
+          "items": [
+            {
+              "name": "Potion",
+              "count": 5
+            },
+            {
+              "name": "Pokeball",
+              "count": 10
+            }
+          ],
+          "facing": "left"
+        }
+      ],
+      "evolver": [],
+      "doctors": []
+    },
+    {
+      "path": "gym.tmx",
+      "teleport": [
+        {
+          "x": 11,
+          "y": 13,
+          "destination": "map.tmx",
+          "target_x": 24,
+          "target_y": 24
+        },
+        {
+          "x": 12,
+          "y": 13,
+          "destination": "map.tmx",
+          "target_x": 24,
+          "target_y": 24
+        },
+        {
+          "x": 13,
+          "y": 13,
+          "destination": "map.tmx",
+          "target_x": 24,
+          "target_y": 24
+        }
+      ],
+      "player": {
+        "x": 12,
+        "y": 13
+      },
+      "enemy_trainers": [],
+      "sellers": [],
+      "shop_keepers": [],
+      "evolver": [],
+      "doctors": []
+    },
+    {
+      "path": "map2.tmx",
+      "teleport": [
+        {
+          "x": 25,
+          "y": 1,
+          "destination": "map.tmx",
+          "target_x": 49,
+          "target_y": 36
+        },
+        {
+          "x": 24,
+          "y": 1,
+          "destination": "map.tmx",
+          "target_x": 49,
+          "target_y": 36
+        },
+        {
+          "x": 23,
+          "y": 1,
+          "destination": "map.tmx",
+          "target_x": 49,
+          "target_y": 36
+        },
+        {
+          "x": 9,
+          "y": 10,
+          "destination": "shop.tmx",
+          "target_x": 12,
+          "target_y": 13
+        },
+        {
+          "x": 18,
+          "y": 10,
+          "destination": "hospital.tmx",
+          "target_x": 12,
+          "target_y": 13
+        },
+        {
+          "x": 17,
+          "y": 10,
+          "destination": "hospital.tmx",
+          "target_x": 12,
+          "target_y": 13
+        }
+      ],
+      "player": {
+        "x": 24,
+        "y": 1
+      },
+      "enemy_trainers": [],
+      "sellers": [],
+      "shop_keepers": [],
+      "evolver": [
+        {
+          "x": 17.0,
+          "y": 17.0,
+          "sprite_name": "ow2",
+          "facing": "right"
+        }
+      ],
+      "doctors": []
+    },
+    {
+      "path": "shop.tmx",
+      "teleport": [
+        {
+          "x": 12,
+          "y": 13,
+          "destination": "map2.tmx",
+          "target_x": 9,
+          "target_y": 11
+        },
+        {
+          "x": 13,
+          "y": 13,
+          "destination": "map2.tmx",
+          "target_x": 9,
+          "target_y": 11
+        },
+        {
+          "x": 11,
+          "y": 13,
+          "destination": "map2.tmx",
+          "target_x": 9,
+          "target_y": 11
+        }
+      ],
+      "player": {
+        "x": 0,
+        "y": 1
+      },
+      "enemy_trainers": [],
+      "sellers": [
+        {
+          "x": 12.0,
+          "y": 1.0,
+          "sprite_name": "ow6",
+          "items": [
+            {
+              "name": "Potion",
+              "count": 1000
+            },
+            {
+              "name": "Pokeball",
+              "count": 1500
+            },
+            {
+              "name": "Strengthening spell",
+              "count": 5
+            },
+            {
+              "name": "Defense spell",
+              "count": 5
+            },
+            {
+              "name": "Stun spell",
+              "count": 5
+            }
+          ],
+          "facing": "down"
+        }
+      ],
+      "shop_keepers": [],
+      "evolver": [],
+      "doctors": []
+    },
+    {
+      "path": "hospital.tmx",
+      "teleport": [
+        {
+          "x": 12,
+          "y": 13,
+          "destination": "map2.tmx",
+          "target_x": 17,
+          "target_y": 11
+        },
+        {
+          "x": 11,
+          "y": 13,
+          "destination": "map2.tmx",
+          "target_x": 17,
+          "target_y": 11
+        },
+        {
+          "x": 13,
+          "y": 13,
+          "destination": "map2.tmx",
+          "target_x": 18,
+          "target_y": 11
+        }
+      ],
+      "player": {
+        "x": 14,
+        "y": 14
+      },
+      "enemy_trainers": [],
+      "sellers": [],
+      "shop_keepers": [],
+      "evolver": [],
+      "doctors": [
+        {
+          "x": 12.0,
+          "y": 1.0,
+          "sprite_name": "ow6",
+          "facing": "down"
+        }
+      ]
+    }
+  ],
+  "current_map": "map.tmx",
+  "player": {
+    "x": 48.258601297276655,
+    "y": 27.38990317140446,
+    "sprite_name": "ow1"
+  },
+  "bag": {
+    "monsters": [
+      {
+        "name": "Greenchu",
+        "hp": 290,
+        "max_hp": 290,
+        "level": 29,
+        "sprite_path": "menu_sprites/menusprite1.png",
+        "element_type": "grass",
+        "xp": 0,
+        "max_xp": 290,
+        "moves": [
+          {
+            "name": "Tackle",
+            "power": 40,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Growl",
+            "power": 0,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Vine Whip",
+            "power": 45,
+            "type": "grass",
+            "anim_img": "attack6.png"
+          },
+          {
+            "name": "Quick Attack",
+            "power": 40,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          }
+        ],
+        "sprite_idle": "sprites/sprite1_idle.png",
+        "sprite_attack": "sprites/sprite1_attack.png",
+        "evolution_next": "chuchu",
+        "max_level": 29
+      },
+      {
+        "name": "Ratasf",
+        "hp": 0,
+        "max_hp": 250,
+        "level": 25,
+        "sprite_path": "menu_sprites/menusprite7.png",
+        "element_type": "fire",
+        "xp": 0,
+        "max_xp": 250,
+        "moves": [
+          {
+            "name": "Scratch",
+            "power": 40,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Tackle",
+            "power": 40,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Quick Attack",
+            "power": 40,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Headbutt",
+            "power": 70,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          }
+        ]
+      },
+      {
+        "name": "Capybara",
+        "hp": 20,
+        "max_hp": 100,
+        "level": 10,
+        "sprite_path": "menu_sprites/menusprite4.png",
+        "element_type": "normal",
+        "xp": 0,
+        "max_xp": 100,
+        "moves": [
+          {
+            "name": "Tackle",
+            "power": 40,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Rest",
+            "power": 0,
+            "type": "neutral",
+            "anim_img": "rest.png"
+          },
+          {
+            "name": "Headbutt",
+            "power": 70,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Water Gun",
+            "power": 40,
+            "type": "water",
+            "anim_img": "attack3.png"
+          }
+        ]
+      },
+      {
+        "name": "Cuit-Cuit",
+        "hp": 110,
+        "max_hp": 280,
+        "level": 28,
+        "sprite_path": "menu_sprites/menusprite5.png",
+        "element_type": "normal"
+      },
+      {
+        "name": "Damncold",
+        "hp": 380,
+        "max_hp": 400,
+        "level": 40,
+        "sprite_path": "menu_sprites/menusprite6.png",
+        "element_type": "water"
+      },
+      {
+        "name": "Veganchu",
+        "level": 99,
+        "hp": 990,
+        "max_hp": 990,
+        "sprite_path": "menu_sprites/menusprite3.png",
+        "element_type": "grass",
+        "xp": 0,
+        "max_xp": 990,
+        "moves": [
+          {
+            "name": "Thunderbolt",
+            "power": 90,
+            "type": "neutral",
+            "anim_img": "attack2.png"
+          },
+          {
+            "name": "Iron Tail",
+            "power": 100,
+            "type": "neutral",
+            "anim_img": "attack2.png"
+          },
+          {
+            "name": "Seed Bomb",
+            "power": 80,
+            "type": "grass",
+            "anim_img": "attack6.png"
+          },
+          {
+            "name": "Thunder Wave",
+            "power": 0,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          }
+        ]
+      },
+      {
+        "name": "Micake",
+        "level": 4,
+        "hp": 40,
+        "max_hp": 40,
+        "sprite_path": "menu_sprites/menusprite10.png",
+        "element_type": "normal",
+        "xp": 0,
+        "max_xp": 40,
+        "moves": [
+          {
+            "name": "Quick Attack",
+            "power": 40,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Headbutt",
+            "power": 70,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Bite",
+            "power": 60,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Rest",
+            "power": 0,
+            "type": "neutral",
+            "anim_img": "rest.png"
+          }
+        ]
+      },
+      {
+        "name": "Dolp",
+        "level": 29,
+        "hp": 290,
+        "max_hp": 290,
+        "sprite_path": "menu_sprites/menusprite12.png",
+        "element_type": "water",
+        "xp": 0,
+        "max_xp": 290,
+        "moves": [
+          {
+            "name": "Headbutt",
+            "power": 70,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Bubble",
+            "power": 40,
+            "type": "water",
+            "anim_img": "attack3.png"
+          },
+          {
+            "name": "Quick Attack",
+            "power": 40,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Bubble",
+            "power": 40,
+            "type": "water",
+            "anim_img": "attack3.png"
+          }
+        ]
+      },
+      {
+        "name": "Micake",
+        "level": 8,
+        "hp": 80,
+        "max_hp": 80,
+        "sprite_idle": "sprites/sprite10_idle.png",
+        "sprite_attack": "sprites/sprite10_attack.png",
+        "element_type": "normal",
+        "moves": [
+          {
+            "name": "Quick Attack",
+            "power": 40,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Headbutt",
+            "power": 70,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Bite",
+            "power": 60,
+            "type": "neutral",
+            "anim_img": "attack7.png"
+          },
+          {
+            "name": "Rest",
+            "power": 0,
+            "type": "neutral",
+            "anim_img": "rest.png"
+          }
+        ],
+        "evolution_next": "snakey",
+        "max_level": 29,
+        "sprite_path": "menu_sprites/menusprite10.png"
+      }
+    ],
+    "items": [
+      {
+        "name": "Potion",
+        "count": 5,
+        "sprite_path": "ingame_ui/potion.png"
+      },
+      {
+        "name": "Coins",
+        "count": 100,
+        "sprite_path": "ingame_ui/coin.png"
+      },
+      {
+        "name": "Pokeball",
+        "count": 495,
+        "sprite_path": "ingame_ui/ball.png"
+      },
+      {
+        "name": "Strengthening spell",
+        "count": 2,
+        "sprite_path": "ingame_ui/options5.png"
+      },
+      {
+        "name": "Defense spell",
+        "count": 3,
+        "sprite_path": "ingame_ui/options6.png"
+      },
+      {
+        "name": "Stun spell",
+        "count": 3,
+        "sprite_path": "ingame_ui/baricon7.png"
+      }
+    ]
+  }
+}
